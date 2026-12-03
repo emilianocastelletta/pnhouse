@@ -1,0 +1,26 @@
+name: Switch Pages a main
+
+on:
+  schedule:
+    - cron: '0 6 7 1 *'   # 7 gennaio, 06:00 UTC (07:00 ora italiana)
+  workflow_dispatch:       # permette il test manuale
+
+permissions:
+  actions: write           # serve per l'auto-disattivazione finale
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Imposta branch main sulle Pages
+        env:
+          GH_TOKEN: ${{ secrets.PAGES_TOKEN }}
+        run: |
+          gh api -X PUT repos/${{ github.repository }}/pages \
+            -f "source[branch]=main" \
+            -f "source[path]=/"
+
+      - name: Disattiva il workflow (esecuzione una tantum)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow disable "Switch Pages a main" --repo ${{ github.repository }}
