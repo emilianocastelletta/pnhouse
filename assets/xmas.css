@@ -1,0 +1,57 @@
+/* PN HOUSE - Christmas 2026 */
+.hero { overflow: hidden; }
+.xmas-lights {
+    position: absolute;
+    top: 88px;
+    left: 0;
+    right: 0;
+    height: 22px;
+    z-index: 10;
+    pointer-events: none;
+    background: radial-gradient(circle, #ffd78a 2px, transparent 4px) 0 0 / 42px 20px repeat-x;
+    filter: drop-shadow(0 0 5px #ffc66b);
+    animation: xmas-glow 2.5s ease-in-out infinite alternate;
+}
+.xmas-snow { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 5; }
+.xmas-snowflake { position: absolute; top: -20px; color: white; opacity: .8; user-select: none; animation: xmas-fall linear infinite; }
+@keyframes xmas-fall {
+    from { transform: translate3d(0, -20px, 0); }
+    to { transform: translate3d(40px, 900px, 0); }
+}
+@keyframes xmas-glow { from { opacity: .5; } to { opacity: 1; } }
+.hero-content { z-index: 10; }
+@media (max-width: 800px) { .xmas-lights { top: 70px; } }
+@media (prefers-reduced-motion: reduce) {
+    .xmas-lights, .xmas-snowflake { animation: none !important; }
+    .xmas-snowflake { display: none; }
+}
+
+/* Fiocco natalizio sopra la foto, sotto il menu */
+.xmas-bow { display: none; }
+@media (min-width: 1180px) {
+    .hero > .xmas-bow {
+        display: block;
+        position: absolute;
+        top: 112px;
+        right: 24px;
+        width: clamp(130px, 11vw, 175px);
+        z-index: 11;
+    }
+    .xmas-bow > svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        pointer-events: none;
+        filter: drop-shadow(0 5px 8px rgb(0 0 0 / 40%));
+        transform-origin: 50% 33%;
+    }
+}
+@media (min-width: 1180px) and (hover: hover) and (pointer: fine)
+       and (prefers-reduced-motion: no-preference) {
+    .xmas-bow:hover > svg { animation: xmas-bow-sway 1.6s ease-in-out infinite; }
+}
+@keyframes xmas-bow-sway {
+    0%, 100% { transform: translateY(0) rotate(0); }
+    25% { transform: translateY(-4px) rotate(5deg); }
+    75% { transform: translateY(-4px) rotate(-5deg); }
+}

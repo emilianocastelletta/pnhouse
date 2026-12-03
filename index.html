@@ -13,7 +13,9 @@
 <meta content="assets/images/pn-house-cover.jpg" property="og:image"/>
 <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
 <link href="assets/style.css" rel="stylesheet"/>
+<link href="assets/xmas.css" rel="stylesheet"/>
 <script defer="" src="assets/script.js"></script>
+<script defer src="assets/xmas.js"></script>
 <style id="pn-booking-release">
 /* PN HOUSE: booking 1.3.0 */
 html { scroll-behavior: smooth; }
@@ -48,6 +50,23 @@ html { scroll-behavior: smooth; }
 <section aria-labelledby="hero-title" class="hero">
 <img alt="Soggiorno luminoso di PN HOUSE con cucina, tavolo e soffitto con travi in legno" fetchpriority="high" height="1080" src="assets/images/soggiorno-cucina.webp" width="1920"/>
 <div class="hero-overlay"></div>
+<div class="xmas-bow" aria-hidden="true">
+  <svg viewBox="0 0 160 120" focusable="false">
+    <defs>
+      <linearGradient id="pn-xmas-ribbon" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop stop-color="#f65a5d"/>
+        <stop offset=".48" stop-color="#cf2339"/>
+        <stop offset="1" stop-color="#830e25"/>
+      </linearGradient>
+    </defs>
+    <path d="M75 48C72 70 58 92 32 111L52 107L55 120C72 103 83 80 85 57Z" fill="url(#pn-xmas-ribbon)"/>
+    <path d="M85 48C89 70 103 92 129 111L109 107L106 120C89 103 78 80 76 57Z" fill="url(#pn-xmas-ribbon)"/>
+    <path d="M78 40C60 21 32 5 17 13C5 20 7 47 17 61C28 75 54 62 78 51Z" fill="url(#pn-xmas-ribbon)" stroke="#ff8885" stroke-width="1.2"/>
+    <path d="M82 40C100 21 128 5 143 13C155 20 153 47 143 61C132 75 106 62 82 51Z" fill="url(#pn-xmas-ribbon)" stroke="#ff8885" stroke-width="1.2"/>
+    <path d="M73 44C54 33 37 29 24 31M87 44C106 33 123 29 136 31" fill="none" stroke="#780b21" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+    <rect x="70" y="34" width="20" height="25" rx="6" fill="#d9a94f" stroke="#ffe0a0" stroke-width="1.5"/>
+  </svg>
+</div>
 <div class="hero-content wrap">
 <p class="eyebrow">San Gemini · Umbria</p>
 <h1 id="hero-title">Il tuo rifugio<br/>nel cuore verde d'Italia</h1>
@@ -83,12 +102,12 @@ html { scroll-behavior: smooth; }
 <section class="location section" id="territorio">
 <div class="wrap location-grid">
 <div><p class="eyebrow">Il territorio</p><h2>Una base ideale per scoprire l'Umbria</h2><p>Dal borgo di San Gemini puoi partire alla scoperta di Carsulae, delle Cascate delle Marmore, di Narni, Terni e dei tanti borghi umbri. Natura, archeologia, cultura ed enogastronomia sono a portata di viaggio.</p>
-<a class="button light" href="https://www.google.com/maps/search/?api=1&amp;query=San%20Gemini%20TR" rel="noopener noreferrer" target="_blank">Apri San Gemini sulla mappa</a>
+<a class="button light" href="https://www.google.com/maps/search/?api=1&query=San%20Gemini%20TR" rel="noopener noreferrer" target="_blank">Apri San Gemini sulla mappa</a>
 </div>
 <div aria-label="Luoghi da scoprire" class="places"><span>San Gemini</span><span>Carsulae</span><span>Cascate delle Marmore</span><span>Narni</span><span>Valnerina</span><span>Spoleto</span></div>
 </div>
 </section>
-    <!-- PN-HOUSE-HOME-ATTRACTIONS-V2 -->
+ <!-- PN-HOUSE-HOME-ATTRACTIONS-V2 -->
 <section class="attractions section" id="attrazioni" aria-labelledby="attractions-title">
 <div class="wrap">
 <p class="eyebrow dark">Attrazioni da scoprire</p>
@@ -99,7 +118,7 @@ html { scroll-behavior: smooth; }
 <a class="attraction-card" href="https://corsallanello.it/" target="_blank" rel="noopener noreferrer"><h3>Corsa all&#x27;Anello di Narni</h3><p>Una grande rievocazione storica nel cuore medievale di Narni.</p><span>Scopri di più &#8599;</span></a>
 <a class="attraction-card" href="https://cascatadellemarmore.info/" target="_blank" rel="noopener noreferrer"><h3>Cascata delle Marmore</h3><p>Natura, sentieri e spettacolo dell’acqua.</p><span>Scopri di più &#8599;</span></a>
 <a class="attraction-card" href="https://www.montefalco.it/" target="_blank" rel="noopener noreferrer"><h3>Montefalco</h3><p>Panorami umbri, arte e tradizione del Sagrantino.</p><span>Scopri di più &#8599;</span></a>
-<a class="attraction-card" href="https://www.visitodi.it/" target="_blank" rel="noopener noreferrer"><h3>Todi</h3><p>Arte, paesaggio e storia affacciati sulla valle del Tevere.</p><span>Scopri di più &#8599;</span></a>
+<a class="attraction-card" href="https://www.visitodi.it/" target="_blank" rel="noopener noreferrer"><h3>Todi</h3><p>Arte, paesaggio e una delle cattedrali più affascinanti d’Italia.</p><span>Scopri di più &#8599;</span></a>
 <a class="attraction-card" href="https://www.civita-di-bagnoregio.info/" target="_blank" rel="noopener noreferrer"><h3>Civita di Bagnoregio</h3><p>Un borgo sospeso nella Valle dei Calanchi.</p><span>Scopri di più &#8599;</span></a>
 <a class="attraction-card" href="https://www.visitsellano.info/it/scopri-sellano/il-ponte-tibetano" target="_blank" rel="noopener noreferrer"><h3>Ponte tibetano di Sellano</h3><p>Un’esperienza panoramica nell’Appennino umbro.</p><span>Scopri di più &#8599;</span></a>
 <a class="attraction-card" href="https://www.duomodiorvieto.it/" target="_blank" rel="noopener noreferrer"><h3>Orvieto e il suo Duomo</h3><p>Arte, storia e una delle cattedrali più affascinanti d’Italia.</p><span>Scopri di più &#8599;</span></a>
@@ -109,31 +128,31 @@ html { scroll-behavior: smooth; }
 <div class="atlas-cta"><div><p>Apri l’atlante completo con destinazioni, direzioni e distanze in linea d’aria da PN HOUSE.</p></div><a class="button" href="explore.html">Esplora tutti i dintorni</a></div>
 </div>
 </section>
-    <section class="rome-feature" aria-labelledby="rome-title">
-      <div class="rome-feature-inner wrap">
-        <div class="rome-feature-copy">
-          <p class="eyebrow">Una gita nella Citt&#224; Eterna</p>
-          <h2 id="rome-title">Roma, a poco pi&#249; di un&#39;ora da San Gemini</h2>
-          <p>Dal verde dell&#39;Umbria alle luci del Colosseo: Roma &#232; una splendida idea per una gita in giornata. Il viaggio in auto richiede indicativamente circa un&#39;ora e un quarto o pi&#249;, secondo il percorso e il traffico.</p>
-        </div>
-        <figure class="rome-feature-figure">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/2/28/ColosseumAtEvening.jpg" alt="Il Colosseo di Roma illuminato alla sera" width="3072" height="1972" loading="lazy">
-          <figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:ColosseumAtEvening.jpg" target="_blank" rel="noopener noreferrer">Andreas Tille / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Immagine originale; ritaglio di visualizzazione.</figcaption>
-        </figure>
-      </div>
-    </section>
+ <section class="rome-feature" aria-labelledby="rome-title">
+ <div class="rome-feature-inner wrap">
+ <div class="rome-feature-copy">
+ <p class="eyebrow">Una gita nella Citt&#224; Eterna</p>
+ <h2 id="rome-title">Roma, a poco pi&#249; di un&#39;ora da San Gemini</h2>
+ <p>Dal verde dell&#39;Umbria alle luci del Colosseo: Roma &#232; una splendida idea per una gita in giornata. Il viaggio in auto richiede indicativamente circa un&#39;ora e un quarto o pi&#249;, secondo il percorso e il traffico.</p>
+ </div>
+ <figure class="rome-feature-figure">
+ <img src="https://upload.wikimedia.org/wikipedia/commons/2/28/ColosseumAtEvening.jpg" alt="Il Colosseo di Roma illuminato alla sera" width="3072" height="1972" loading="lazy">
+ <figcaption>Foto: <a href="https://commons.wikimedia.org/wiki/File:ColosseumAtEvening.jpg" target="_blank" rel="noopener noreferrer">Andreas Tille / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Immagine originale; ritaglio di visualizzazione.</figcaption>
+ </figure>
+ </div>
+ </section>
 <section class="booking section" id="prenota" aria-labelledby="pn-booking-title">
-  <div class="wrap booking-box">
-    <div>
-      <p class="eyebrow dark">Prenota il tuo soggiorno</p>
-      <h2 id="pn-booking-title">PN HOUSE ti aspetta</h2>
-      <p>Scegli come organizzare il tuo soggiorno: consulta disponibilità e tariffe su Booking.com oppure contattaci direttamente su WhatsApp per informazioni e richieste di prenotazione.</p>
-    </div>
-    <div class="pn-booking-actions">
-      <a class="button" href="https://www.booking.com/hotel/it/pn-house.it.html" target="_blank" rel="noopener noreferrer">Prenota su Booking.com ↗</a>
-      <a class="button pn-booking-whatsapp" href="https://wa.me/393479417502?text=Buongiorno%21%20Vorrei%20informazioni%20per%20un%20soggiorno%20presso%20PN%20HOUSE.%0AArrivo%3A%20%E2%80%A6%0APartenza%3A%20%E2%80%A6%0ANumero%20di%20ospiti%3A%20%E2%80%A6" target="_blank" rel="noopener noreferrer">Contattaci su WhatsApp</a>
-    </div>
-  </div>
+ <div class="wrap booking-box">
+ <div>
+ <p class="eyebrow dark">Prenota il tuo soggiorno</p>
+ <h2 id="pn-booking-title">PN HOUSE ti aspetta</h2>
+ <p>Scegli come organizzare il tuo soggiorno: consulta disponibilità e tariffe su Booking.com oppure contattaci direttamente su WhatsApp per informazioni e richieste di prenotazione.</p>
+ </div>
+ <div class="pn-booking-actions">
+ <a class="button" href="https://www.booking.com/hotel/it/pn-house.it.html" target="_blank" rel="noopener noreferrer">Prenota su Booking.com ↗</a>
+ <a class="button pn-booking-whatsapp" href="https://wa.me/393479417502?text=Buongiorno%21%20Vorrei%20informazioni%20per%20un%20soggiorno%20presso%20PN%20HOUSE.%0AArrivo%3A%20%E2%80%A6%0APartenza%3A%20%E2%80%A6%0ANumero%20di%20ospiti%3A%20%E2%80%A6" target="_blank" rel="noopener noreferrer">Contattaci su WhatsApp</a>
+ </div>
+ </div>
 </section>
 </main>
 <!-- PN-HOUSE-FOOTER-CONTACTS-V1 -->
@@ -141,15 +160,15 @@ html { scroll-behavior: smooth; }
 <div><a class="brand footer-brand" href="#home"><span>PN</span> HOUSE</a><p>Locazione turistica a San Gemini (TR), Umbria.</p></div>
 <div><h2>Informazioni</h2><p>Check-in: 15:00–20:00<br>Check-out: 10:00–12:00<br>Animali non ammessi · Vietato fumare</p></div>
 <div><h2>Licenza</h2><p><strong>CIR</strong> 055029C21A037642<br><strong>CIN</strong> IT055029C21A037642</p></div>
-<div class="footer-contacts"><h2>Contatti</h2><p><span>Info e prenotazioni</span><br><a href="mailto:pnhouse26@gmail.com">pnhouse26@gmail.com</a></p><p><a class="whatsapp-link" href="https://wa.me/393479417502" target="_blank" rel="noopener noreferrer" aria-label="Contatta PN HOUSE su WhatsApp"><svg class="whatsapp-icon" aria-hidden="true" viewBox="0 0 32 32" focusable="false"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 2.4a10.6 10.6 0 0 1 9.2 15.9A10.6 10.6 0 0 1 10 25l-.5-.3-1.2.0 1-3.5-.3-.6A10.6 10.6 0 0 1 16 5.4Zm-5.1 4.4c-.3 0-.7.1-.9.5-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.8.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.2-.4-.3-.8-.5l-2.4-1.1c-.3-.1-.6-.2-.8.2l-1.1 1.3c-.2.2-.4.3-.8.1-2.1-1-3.5-2.8-3.6-3-.2-.4 0-.6.1-.7l.6-.7.4-.6c.1-.2 0-.5 0-.7l-1.1-2.6c-.3-.7-.6-.7-.9-.7h-.7Z"/></svg><span>WhatsApp</span></a></p></div>
+<div class="footer-contacts"><h2>Contatti</h2><p><span>Info e prenotazioni</span><br><a href="mailto:pnhouse26@gmail.com">pnhouse26@gmail.com</a></p><p><a class="whatsapp-link" href="https://wa.me/393479417502" target="_blank" rel="noopener noreferrer" aria-label="Contatta PN HOUSE su WhatsApp"><svg class="whatsapp-icon" aria-hidden="true" viewBox="0 0 32 32" focusable="false"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 2.4a10.6 10.6 0 0 1 9.2 15.9A10.6 10.6 0 0 1 10 25l-.5-.3-1.2.0 1-3.5-.3-.6A10.6 10.6 0 0 1 16 5.4Zm-5.1 4.4c-.3 0-.7.1-.9.5-.5.5-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.8.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7-.1-.2-.4-.3-.8-.5l-2.4-1.1c-.3-.1-.6-.2-.8.2l-1.1 1.3c-.2.2-.4.3-.7.1-.4-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.5.3-.6c.1-.2.1-.4 0-.6l-1.1-2.6c-.2-.6-.5-.7-.8-.7h-.7Z"/></svg><span>WhatsApp</span></a></p></div>
 </div><div class="wrap copyright"><span>© <span id="year"></span> PN HOUSE. Sito informativo senza cookie di profilazione.</span>
-  <span class="site-version">Versione Sito: 1.3.0.20261019</span></div></footer>
+ <span class="site-version">Versione Sito: 1.3.0.20261019</span></div></footer>
 <dialog id="lightbox"><button aria-label="Chiudi immagine" class="close">×</button><img alt="Fotografia ingrandita di PN HOUSE"/></dialog>
 
 <!-- Cloudflare Web Analytics -->
 <script type='module'
-        src='https://static.cloudflareinsights.com/beacon.min.js'
-        data-cf-beacon='{"token": "18e69ea9ef414a25a74eef29d0ac1e6f"}'></script>
+ src='https://static.cloudflareinsights.com/beacon.min.js'
+ data-cf-beacon='{"token": "18e69ea9ef414a25a74eef29d0ac1e6f"}'></script>
 <!-- End Cloudflare Web Analytics -->
 </body>
 </html>
