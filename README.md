@@ -10,9 +10,10 @@ Sito statico responsive per PN HOUSE, San Gemini (TR).
 5. Seleziona il branch `main`, cartella `/(root)`, quindi **Save**.
 
 ## Personalizzazione
-- Testi: `index.html`
+- Testi, in tutte le lingue: `tools/testi.json`
+- Struttura delle pagine: `tools/build.py`
+- Dopo ogni modifica a questi due file: `python3 tools/build.py`. Non modificare a mano i file HTML: vengono rigenerati.
 - Colori e impaginazione: `assets/style.css`
-- Foto: `assets/images/`
-- Link Booking: cerca `booking.com` in `index.html`
+- Foto: `assets/images/` (ogni foto ha anche le versioni `-800` e `-1280`)
 
-Il sito non usa moduli, analytics o cookie di profilazione. I font sono caricati da Google Fonts; per eliminare anche questa chiamata esterna, rimuovere la prima riga di `assets/style.css`.
+Il sito usa Cloudflare Web Analytics, senza cookie di profilazione. I font sono locali: Forum e Onest, licenza SIL OFL.

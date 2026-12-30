@@ -1,6 +1,24 @@
 # Changelog - PN HOUSE
 Questo file registra le modifiche alle versioni del sito. Le nuove versioni vanno aggiunte in cima, indicando la data di pubblicazione effettiva.
 
+## [2.0.0] - 2026-12-30
+Versione di prova sul branch `nuovo-sito`.
+
+### Added
+- Ingresso animato: la foto di casa si apre da una sagoma a capanna.
+- Paesaggio illustrato con la luce reale di San Gemini, alba, tramonto e cursore delle ore.
+- Modulo date e ospiti che compila il link Booking.com e il messaggio WhatsApp.
+- Atlante Esplora con raggio regolabile; illustrazioni nella pagina Attività, ora nel menu.
+- Dati strutturati, canonical, hreflang, sitemap.xml e immagini in più dimensioni.
+- `tools/build.py` e `tools/testi.json`: tutte le pagine nascono da un unico file di testi.
+
+### Changed
+- Nuova grafica e nuovi font locali con licenza libera (Forum e Onest).
+
+### Fixed
+- Testi rimasti in italiano nelle pagine tradotte.
+- Descrizione della camera: cabina armadio, non bagno adiacente.
+
 ## [1.3.0] - 2026-10-19
 
 ### Added
